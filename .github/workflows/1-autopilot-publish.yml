@@ -1,0 +1,34 @@
+name: 1. CompactDeskLab Autopilot (Tue/Fri 10:00 AM IST)
+
+on:
+  schedule:
+    - cron: '30 4 * * 2,5'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  autopilot-publish:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run CompactDeskLab SEO Agent v3.2
+        env:
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          GROQ_API_KEY: ${{ secrets.GROQ_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+          DEVTO_API_KEY: ${{ secrets.DEVTO_API_KEY }}
+        run: python3 agent/seo_agent.py write
+      - name: Commit & Push Live Post
+        run: |
+          git config user.name "CompactDeskLab SEO Agent"
+          git config user.email "agent@compactdesklab.com"
+          git add -A
+          git diff --staged --quiet || git commit -m "Agent: Autopilot SEO post + visuals + RSS"
+          git push
