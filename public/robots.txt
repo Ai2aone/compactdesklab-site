@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://compactdesklab-site.airaone4329.workers.dev/sitemap-index.xml
