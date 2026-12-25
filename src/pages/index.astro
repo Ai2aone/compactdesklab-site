@@ -1,0 +1,57 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const posts = (await getCollection('blog')).sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf());
+const featured = posts[0];
+const rest = posts.slice(1);
+const pillars = ["Pillar 1: Small-Space Desks & Chairs", "Pillar 2: Renter-Friendly Ergonomics", "Pillar 3: Lighting, Cable & Acoustics"];
+---
+<BaseLayout title="Smart Home Office & Small-Space Ergonomics" description="Verified 2026 measurements, renter-friendly standing desk guides, chair comparisons, and cable-free layouts for apartments and compact rooms.">
+  <section style="background:linear-gradient(135deg,#0f172a,#064e3b);color:#fff;border-radius:22px;padding:clamp(2rem,4vw,3.4rem);margin-bottom:2.5rem;">
+    <span style="display:inline-block;background:rgba(255,255,255,0.14);color:#34d399;padding:0.3rem 0.8rem;border-radius:999px;font-size:0.78rem;font-weight:700;margin-bottom:1rem;">2026 VERIFIED GUIDES &amp; BENCHMARKS</span>
+    <h1 style="color:#fff;font-size:clamp(1.9rem,4vw,2.9rem);margin:0 0 0.9rem;max-width:760px;">Ergonomic Home Offices Built for Small Spaces.</h1>
+    <p style="color:#cbd5e1;font-size:1.05rem;max-width:650px;margin:0 0 1.5rem;">Verified 2026 measurements, renter-friendly standing desk guides, chair comparisons, and cable-free layouts for apartments and compact rooms.</p>
+    <a href="/blog" style="display:inline-block;background:#34d399;color:#0f172a;padding:0.75rem 1.35rem;border-radius:11px;font-weight:800;">Explore All Guides &rarr;</a>
+  </section>
+
+  {featured && (
+    <section style="margin-bottom:2.75rem;">
+      <h2 style="font-size:1.35rem;margin:0 0 1rem;">Featured Blueprint</h2>
+      <article class="post-card" style="display:grid;grid-template-columns:repeat(auto-fit,minmax(300px,1fr));align-items:center;">
+        <a href={`/blog/${featured.slug}`}>
+          <img src={featured.data.coverImage || '/images/default-cover.svg'} alt={featured.data.title} style="width:100%;height:100%;min-height:240px;object-fit:cover;display:block;" />
+        </a>
+        <div style="padding:1.75rem;">
+          <span class="badge">{featured.data.pillar}</span>
+          <h3 style="font-size:1.55rem;margin:0.75rem 0 0.7rem;"><a href={`/blog/${featured.slug}`} style="color:var(--text);">{featured.data.title}</a></h3>
+          <p style="color:var(--muted);margin:0 0 1.15rem;">{featured.data.description}</p>
+          <a href={`/blog/${featured.slug}`} style="font-weight:700;">Read Full Guide &rarr;</a>
+        </div>
+      </article>
+    </section>
+  )}
+
+  <section>
+    <div style="display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:0.75rem;margin-bottom:1.25rem;">
+      <h2 style="font-size:1.35rem;margin:0;">Latest Guides</h2>
+      <div style="display:flex;gap:0.5rem;flex-wrap:wrap;">
+        {pillars.map((p) => (<span class="badge">{p}</span>))}
+      </div>
+    </div>
+    <div class="grid-3">
+      {(rest.length ? rest : posts).map((post) => (
+        <article class="post-card">
+          <a href={`/blog/${post.slug}`}>
+            <img class="post-card-img" src={post.data.coverImage || '/images/default-cover.svg'} alt={post.data.title} loading="lazy" />
+          </a>
+          <div class="post-card-body">
+            <div><span class="badge">{post.data.pillar}</span></div>
+            <h3 class="post-card-title"><a href={`/blog/${post.slug}`}>{post.data.title}</a></h3>
+            <p class="post-card-desc">{post.data.description}</p>
+          </div>
+        </article>
+      ))}
+    </div>
+  </section>
+</BaseLayout>
