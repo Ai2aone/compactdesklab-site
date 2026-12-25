@@ -1,0 +1,120 @@
+---
+interface Props {
+  title: string;
+  description: string;
+  image?: string;
+  faqSchema?: string;
+}
+const { title, description, image = '/images/default-cover.svg', faqSchema } = Astro.props;
+const canonicalURL = new URL(Astro.url.pathname, Astro.site || Astro.url.origin);
+const ogImage = new URL(image, Astro.site || Astro.url.origin);
+---
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>{title} | CompactDeskLab</title>
+    <meta name="description" content={description} />
+    <link rel="canonical" href={canonicalURL} />
+    <meta property="og:title" content={`${title} | CompactDeskLab`} />
+    <meta property="og:description" content={description} />
+    <meta property="og:type" content="article" />
+    <meta property="og:url" content={canonicalURL} />
+    <meta property="og:image" content={ogImage} />
+    <meta name="twitter:card" content="summary_large_image" />
+    <link rel="alternate" type="application/rss+xml" title="CompactDeskLab RSS Feed" href="/rss.xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet" />
+    {faqSchema && <script type="application/ld+json" set:html={faqSchema} />}
+    <style is:global>
+      :root {
+        --bg: #fafaf9;
+        --surface: #ffffff;
+        --border: #e2e8f0;
+        --text: #0f172a;
+        --text-body: #334155;
+        --muted: #64748b;
+        --accent: #065f46;
+        --accent-dark: #064e3b;
+        --accent-soft: #ecfdf5;
+        --secondary: #d97706;
+        --shadow-sm: 0 1px 3px rgba(15, 23, 42, 0.06);
+        --shadow-md: 0 10px 25px -5px rgba(15, 23, 42, 0.08);
+      }
+      * { box-sizing: border-box; }
+      body { margin: 0; font-family: 'Inter', system-ui, sans-serif; background: var(--bg); color: var(--text-body); line-height: 1.72; }
+      h1, h2, h3, h4 { font-family: 'Plus Jakarta Sans', 'Inter', sans-serif; color: var(--text); line-height: 1.24; letter-spacing: -0.02em; }
+      a { color: var(--accent); text-decoration: none; }
+      a:hover { color: var(--accent-dark); }
+      img { max-width: 100%; height: auto; }
+      .container { max-width: 1120px; margin: 0 auto; padding: 0 1.25rem; }
+      .site-header { position: sticky; top: 0; z-index: 40; background: rgba(255,255,255,0.92); backdrop-filter: blur(12px); border-bottom: 1px solid var(--border); }
+      .nav-inner { display: flex; align-items: center; justify-content: space-between; height: 68px; gap: 1rem; }
+      .brand { display: flex; align-items: center; gap: 0.65rem; font-family: 'Plus Jakarta Sans', sans-serif; font-weight: 800; font-size: 1.18rem; color: var(--text); }
+      .brand-mark { width: 34px; height: 34px; border-radius: 10px; background: linear-gradient(135deg, #065f46, #d97706); color: #fff; display: flex; align-items: center; justify-content: center; font-size: 0.85rem; font-weight: 800; }
+      .nav-links { display: flex; align-items: center; gap: 1.25rem; font-size: 0.92rem; font-weight: 600; }
+      .nav-links a { color: var(--text-body); }
+      .nav-cta { background: var(--accent); color: #fff !important; padding: 0.5rem 1rem; border-radius: 9px; font-size: 0.86rem; font-weight: 700; }
+      .badge { display: inline-flex; align-items: center; font-size: 0.75rem; font-weight: 700; padding: 0.25rem 0.65rem; border-radius: 999px; background: var(--accent-soft); color: var(--accent); }
+      .badge-alt { background: #fef3c7; color: #92400e; }
+      .grid-3 { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 1.5rem; }
+      .post-card { background: var(--surface); border: 1px solid var(--border); border-radius: 16px; overflow: hidden; box-shadow: var(--shadow-sm); display: flex; flex-direction: column; transition: transform 0.2s, box-shadow 0.2s; }
+      .post-card:hover { transform: translateY(-3px); box-shadow: var(--shadow-md); }
+      .post-card-img { width: 100%; aspect-ratio: 16/9; object-fit: cover; display: block; border-bottom: 1px solid var(--border); }
+      .post-card-body { padding: 1.25rem; display: flex; flex-direction: column; flex: 1; gap: 0.6rem; }
+      .post-card-title { margin: 0; font-size: 1.08rem; line-height: 1.35; }
+      .post-card-title a { color: var(--text); }
+      .post-card-desc { margin: 0; font-size: 0.9rem; color: var(--muted); flex: 1; }
+      .prose h2 { font-size: 1.48rem; margin: 2.1rem 0 0.85rem; padding-bottom: 0.4rem; border-bottom: 1px solid var(--border); }
+      .prose h3 { font-size: 1.18rem; margin: 1.5rem 0 0.6rem; }
+      .prose blockquote { margin: 1.4rem 0; padding: 1rem 1.25rem; background: var(--accent-soft); border-left: 4px solid var(--accent); border-radius: 0 12px 12px 0; color: var(--text); }
+      .prose table { width: 100%; border-collapse: collapse; margin: 1.5rem 0; font-size: 0.9rem; display: block; overflow-x: auto; }
+      .prose th { background: #f1f5f9; text-align: left; padding: 0.7rem 0.9rem; border: 1px solid var(--border); color: var(--text); }
+      .prose td { padding: 0.7rem 0.9rem; border: 1px solid var(--border); }
+      .prose pre { background: #0f172a; color: #e2e8f0; padding: 1.1rem; border-radius: 12px; overflow-x: auto; font-size: 0.86rem; }
+      .prose img { width: 100%; border-radius: 14px; border: 1px solid var(--border); box-shadow: 0 8px 24px rgba(15,23,42,0.06); margin: 1.5rem 0; }
+      .site-footer { margin-top: 4rem; background: #0f172a; color: #94a3b8; padding: 3rem 0 2rem; font-size: 0.9rem; }
+      .site-footer a { color: #cbd5e1; }
+      .footer-grid { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 2rem; padding-bottom: 2rem; border-bottom: 1px solid #1e293b; }
+      .footer-links { display: flex; flex-wrap: wrap; gap: 1.2rem; }
+      @media (max-width: 680px) { .nav-links a:not(.nav-cta) { display: none; } }
+    </style>
+  </head>
+  <body>
+    <header class="site-header">
+      <div class="container nav-inner">
+        <a href="/" class="brand"><span class="brand-mark">CD</span><span>CompactDeskLab</span></a>
+        <nav class="nav-links">
+          <a href="/blog">All Guides</a>
+          <a href="/about">About</a>
+          <a href="/contact">Contact</a>
+          <a href="/blog" class="nav-cta">Browse Guides &rarr;</a>
+        </nav>
+      </div>
+    </header>
+    <main class="container" style="padding-top:2.2rem;padding-bottom:2rem;">
+      <slot />
+    </main>
+    <footer class="site-footer">
+      <div class="container">
+        <div class="footer-grid">
+          <div style="max-width:360px;">
+            <div style="color:#fff;font-weight:800;font-size:1.1rem;margin-bottom:0.4rem;">CompactDeskLab</div>
+            <div>Smart Home Office & Small-Space Ergonomics. Independent, research-backed guides for US, UK &amp; Canada readers.</div>
+          </div>
+          <div class="footer-links">
+            <a href="/about">About</a>
+            <a href="/contact">Contact</a>
+            <a href="/privacy-policy">Privacy Policy</a>
+            <a href="/disclaimer">Affiliate Disclaimer</a>
+            <a href="/terms">Terms</a>
+            <a href="/rss.xml">RSS</a>
+          </div>
+        </div>
+        <div style="padding-top:1.25rem;font-size:0.82rem;">&copy; 2026 CompactDeskLab. All rights reserved.</div>
+      </div>
+    </footer>
+  </body>
+</html>
