@@ -1,0 +1,272 @@
+[
+  {
+    "id": "CDL-01",
+    "keyword": "best narrow standing desk under 40 inches for apartments",
+    "pillar": "Pillar 1: Small-Space Desks & Chairs",
+    "intent": "Commercial",
+    "monetization_hook": "Amazon / FlexiSpot Affiliate",
+    "slug": "best-narrow-standing-desk-under-40-inches",
+    "status": "Queued"
+  },
+  {
+    "id": "CDL-02",
+    "keyword": "flexispot e7 vs autonomous smartdesk core for small rooms",
+    "pillar": "Pillar 1: Small-Space Desks & Chairs",
+    "intent": "Comparison",
+    "monetization_hook": "FlexiSpot / Autonomous Affiliate",
+    "slug": "flexispot-e7-vs-autonomous-smartdesk-small-rooms",
+    "status": "Queued"
+  },
+  {
+    "id": "CDL-03",
+    "keyword": "best ergonomic office chair under 300 for small spaces",
+    "pillar": "Pillar 1: Small-Space Desks & Chairs",
+    "intent": "Commercial",
+    "monetization_hook": "Amazon / Branch Chair Affiliate",
+    "slug": "best-ergonomic-office-chair-under-300-small-spaces",
+    "status": "Queued"
+  },
+  {
+    "id": "CDL-04",
+    "keyword": "no drill under desk cable management for renters",
+    "pillar": "Pillar 3: Lighting, Cable & Acoustics",
+    "intent": "How-To",
+    "monetization_hook": "Amazon Cable Tray Bundle",
+    "slug": "no-drill-under-desk-cable-management-renters",
+    "status": "Queued"
+  },
+  {
+    "id": "CDL-05",
+    "keyword": "best standing desk converter for shallow 20 inch desk",
+    "pillar": "Pillar 2: Renter-Friendly Ergonomics",
+    "intent": "Commercial",
+    "monetization_hook": "Amazon / Vari Affiliate",
+    "slug": "best-standing-desk-converter-shallow-20-inch-desk",
+    "status": "Queued"
+  },
+  {
+    "id": "CDL-06",
+    "keyword": "dual monitor arm for thin ikea desk without damage",
+    "pillar": "Pillar 2: Renter-Friendly Ergonomics",
+    "intent": "Problem-Fix",
+    "monetization_hook": "Amazon Monitor Arm + Reinforcement Plate",
+    "slug": "dual-monitor-arm-thin-ikea-desk-without-damage",
+    "status": "Queued"
+  },
+  {
+    "id": "CDL-07",
+    "keyword": "best monitor light bar for eye strain in dark bedrooms",
+    "pillar": "Pillar 3: Lighting, Cable & Acoustics",
+    "intent": "Commercial",
+    "monetization_hook": "BenQ / Quntis Light Bar Affiliate",
+    "slug": "best-monitor-light-bar-eye-strain-dark-bedrooms",
+    "status": "Queued"
+  },
+  {
+    "id": "CDL-08",
+    "keyword": "how to set up a home office in a bedroom closet",
+    "pillar": "Pillar 2: Renter-Friendly Ergonomics",
+    "intent": "Blueprint",
+    "monetization_hook": "Amazon Compact Desk Kit",
+    "slug": "home-office-in-bedroom-closet-setup-guide",
+    "status": "Queued"
+  },
+  {
+    "id": "CDL-09",
+    "keyword": "branch ergonomic chair vs steelcase series 1 comparison",
+    "pillar": "Pillar 1: Small-Space Desks & Chairs",
+    "intent": "Comparison",
+    "monetization_hook": "Branch / Steelcase Affiliate",
+    "slug": "branch-ergonomic-chair-vs-steelcase-series-1",
+    "status": "Queued"
+  },
+  {
+    "id": "CDL-10",
+    "keyword": "best foldable work from home desk for studio apartments",
+    "pillar": "Pillar 1: Small-Space Desks & Chairs",
+    "intent": "Commercial",
+    "monetization_hook": "Amazon Folding Desk Picks",
+    "slug": "best-foldable-work-from-home-desk-studio-apartments",
+    "status": "Queued"
+  },
+  {
+    "id": "CDL-11",
+    "keyword": "renter friendly acoustic panels for zoom calls in echoey rooms",
+    "pillar": "Pillar 3: Lighting, Cable & Acoustics",
+    "intent": "How-To",
+    "monetization_hook": "Amazon Felt Acoustic Panels",
+    "slug": "renter-friendly-acoustic-panels-zoom-calls",
+    "status": "Queued"
+  },
+  {
+    "id": "CDL-12",
+    "keyword": "best walking pad that fits under a 42 inch standing desk",
+    "pillar": "Pillar 2: Renter-Friendly Ergonomics",
+    "intent": "Commercial",
+    "monetization_hook": "Amazon / WalkingPad Affiliate",
+    "slug": "best-walking-pad-under-42-inch-standing-desk",
+    "status": "Queued"
+  },
+  {
+    "id": "CDL-13",
+    "keyword": "how to hide power strips on a glass or metal desk",
+    "pillar": "Pillar 3: Lighting, Cable & Acoustics",
+    "intent": "How-To",
+    "monetization_hook": "Amazon Adhesive Cable Kit",
+    "slug": "hide-power-strips-glass-or-metal-desk",
+    "status": "Queued"
+  },
+  {
+    "id": "CDL-14",
+    "keyword": "best clamp on desk shelf for small laptops and notebooks",
+    "pillar": "Pillar 1: Small-Space Desks & Chairs",
+    "intent": "Commercial",
+    "monetization_hook": "Amazon Desk Shelf Affiliate",
+    "slug": "best-clamp-on-desk-shelf-small-laptops",
+    "status": "Queued"
+  },
+  {
+    "id": "CDL-15",
+    "keyword": "ergonomic desk height chart for people 5ft to 6ft 2",
+    "pillar": "Pillar 2: Renter-Friendly Ergonomics",
+    "intent": "Guide",
+    "monetization_hook": "Footrest + Standing Desk Affiliate",
+    "slug": "ergonomic-desk-height-chart-5ft-to-6ft2",
+    "status": "Queued"
+  },
+  {
+    "id": "CDL-16",
+    "keyword": "best corner desk for tiny bedroom under 200 dollars",
+    "pillar": "Pillar 1: Small-Space Desks & Chairs",
+    "intent": "Commercial",
+    "monetization_hook": "Amazon Corner Desk Affiliate",
+    "slug": "best-corner-desk-tiny-bedroom-under-200",
+    "status": "Queued"
+  },
+  {
+    "id": "CDL-17",
+    "keyword": "usb c single cable dock setup for clean minimalist desk",
+    "pillar": "Pillar 3: Lighting, Cable & Acoustics",
+    "intent": "Blueprint",
+    "monetization_hook": "Anker / CalDigit Dock Affiliate",
+    "slug": "usb-c-single-cable-dock-minimalist-desk",
+    "status": "Queued"
+  },
+  {
+    "id": "CDL-18",
+    "keyword": "best footrest for short people at non adjustable desk",
+    "pillar": "Pillar 2: Renter-Friendly Ergonomics",
+    "intent": "Commercial",
+    "monetization_hook": "Amazon Ergonomic Footrest",
+    "slug": "best-footrest-short-people-non-adjustable-desk",
+    "status": "Queued"
+  },
+  {
+    "id": "CDL-19",
+    "keyword": "how to light a home office with zero natural windows",
+    "pillar": "Pillar 3: Lighting, Cable & Acoustics",
+    "intent": "How-To",
+    "monetization_hook": "Key Light + Daylight Lamp Affiliate",
+    "slug": "light-home-office-zero-natural-windows",
+    "status": "Queued"
+  },
+  {
+    "id": "CDL-20",
+    "keyword": "best armless ergonomic chair that tucks under small desk",
+    "pillar": "Pillar 1: Small-Space Desks & Chairs",
+    "intent": "Commercial",
+    "monetization_hook": "Amazon Armless Chair Picks",
+    "slug": "best-armless-ergonomic-chair-small-desk",
+    "status": "Queued"
+  },
+  {
+    "id": "CDL-21",
+    "keyword": "standing desk wobble fix on thick apartment carpet",
+    "pillar": "Pillar 2: Renter-Friendly Ergonomics",
+    "intent": "Problem-Fix",
+    "monetization_hook": "Chair Mat + Leveling Feet Affiliate",
+    "slug": "standing-desk-wobble-fix-thick-carpet",
+    "status": "Queued"
+  },
+  {
+    "id": "CDL-22",
+    "keyword": "best vertical laptop stand for dual screen macbook setup",
+    "pillar": "Pillar 3: Lighting, Cable & Acoustics",
+    "intent": "Commercial",
+    "monetization_hook": "Amazon Vertical Stand Picks",
+    "slug": "best-vertical-laptop-stand-dual-screen-macbook",
+    "status": "Queued"
+  },
+  {
+    "id": "CDL-23",
+    "keyword": "500 dollar complete ergonomic home office budget breakdown",
+    "pillar": "Pillar 1: Small-Space Desks & Chairs",
+    "intent": "Blueprint",
+    "monetization_hook": "Full Bundle Amazon Links",
+    "slug": "500-dollar-ergonomic-home-office-budget-breakdown",
+    "status": "Queued"
+  },
+  {
+    "id": "CDL-24",
+    "keyword": "best quiet mechanical keyboard for shared apartment calls",
+    "pillar": "Pillar 3: Lighting, Cable & Acoustics",
+    "intent": "Commercial",
+    "monetization_hook": "Keychron / Logitech Silent Affiliate",
+    "slug": "best-quiet-mechanical-keyboard-shared-apartment",
+    "status": "Queued"
+  },
+  {
+    "id": "CDL-25",
+    "keyword": "how to divide bedroom and workspace in a studio apartment",
+    "pillar": "Pillar 2: Renter-Friendly Ergonomics",
+    "intent": "Guide",
+    "monetization_hook": "Room Divider + Rug Affiliate",
+    "slug": "divide-bedroom-workspace-studio-apartment",
+    "status": "Queued"
+  },
+  {
+    "id": "CDL-26",
+    "keyword": "best chair mat for carpet that does not crack under heavy chairs",
+    "pillar": "Pillar 2: Renter-Friendly Ergonomics",
+    "intent": "Commercial",
+    "monetization_hook": "Glass / Polycarbonate Mat Affiliate",
+    "slug": "best-chair-mat-carpet-does-not-crack",
+    "status": "Queued"
+  },
+  {
+    "id": "CDL-27",
+    "keyword": "flexispot e5 vs e7 stability test for dual monitors",
+    "pillar": "Pillar 1: Small-Space Desks & Chairs",
+    "intent": "Comparison",
+    "monetization_hook": "FlexiSpot Direct Affiliate",
+    "slug": "flexispot-e5-vs-e7-stability-dual-monitors",
+    "status": "Queued"
+  },
+  {
+    "id": "CDL-28",
+    "keyword": "best webcam lighting setup for glasses wearers zero glare",
+    "pillar": "Pillar 3: Lighting, Cable & Acoustics",
+    "intent": "How-To",
+    "monetization_hook": "Diffused Ring/Key Light Affiliate",
+    "slug": "webcam-lighting-setup-glasses-zero-glare",
+    "status": "Queued"
+  },
+  {
+    "id": "CDL-29",
+    "keyword": "best under desk drawer attachment for minimalist desks",
+    "pillar": "Pillar 1: Small-Space Desks & Chairs",
+    "intent": "Commercial",
+    "monetization_hook": "Amazon Under-Desk Drawer",
+    "slug": "best-under-desk-drawer-attachment-minimalist-desks",
+    "status": "Queued"
+  },
+  {
+    "id": "CDL-30",
+    "keyword": "complete apartment home office checklist for new remote hires",
+    "pillar": "Pillar 2: Renter-Friendly Ergonomics",
+    "intent": "Checklist",
+    "monetization_hook": "Printable PDF + Gear Affiliate",
+    "slug": "apartment-home-office-checklist-new-remote-hires",
+    "status": "Queued"
+  }
+]
