@@ -1,0 +1,32 @@
+name: 2. CompactDeskLab Weekly Keyword Research (Sun)
+
+on:
+  schedule:
+    - cron: '30 5 * * 0'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  research:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Run Keyword Researcher
+        env:
+          TAVILY_API_KEY: ${{ secrets.TAVILY_API_KEY }}
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          TELEGRAM_BOT_TOKEN: ${{ secrets.TELEGRAM_BOT_TOKEN }}
+          TELEGRAM_CHAT_ID: ${{ secrets.TELEGRAM_CHAT_ID }}
+        run: python3 agent/seo_agent.py research
+      - name: Commit Keywords
+        run: |
+          git config user.name "CompactDeskLab SEO Agent"
+          git config user.email "agent@compactdesklab.com"
+          git add -A
+          git diff --staged --quiet || git commit -m "Agent: Weekly 5 new keywords"
+          git push
