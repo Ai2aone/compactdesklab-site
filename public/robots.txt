@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://compactdesklab-site.airaone4329.workers.dev/sitemap-index.xml
+Sitemap: https://hookandflow-site.airaone4329.workers.dev/sitemap-index.xml
