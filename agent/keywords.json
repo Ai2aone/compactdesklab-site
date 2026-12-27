@@ -268,5 +268,50 @@
     "monetization_hook": "Printable PDF + Gear Affiliate",
     "slug": "apartment-home-office-checklist-new-remote-hires",
     "status": "Queued"
+  },
+  {
+    "id": "KW-31",
+    "keyword": "best compact electric standing desk with built in pullout drawer",
+    "pillar": "Small-Space Ergonomics",
+    "intent": "Commercial",
+    "monetization_hook": "Affiliate links to compact standing desks featuring integrated storage drawers.",
+    "slug": "best-compact-electric-standing-desk-with-drawer",
+    "status": "Queued"
+  },
+  {
+    "id": "KW-32",
+    "keyword": "rolling small standing desk with locking wheels for apartments",
+    "pillar": "Home Office Setup",
+    "intent": "Commercial",
+    "monetization_hook": "Affiliate links to mobile sit-stand desks on casters for flexible apartment layouts.",
+    "slug": "rolling-small-standing-desk-locking-wheels-apartments",
+    "status": "Queued"
+  },
+  {
+    "id": "KW-33",
+    "keyword": "modern glass top standing desk for small bedroom offices",
+    "pillar": "Aesthetics & Workspace Design",
+    "intent": "Commercial",
+    "monetization_hook": "Affiliate links to tempered glass adjustable height desks that maintain an open visual feel.",
+    "slug": "modern-glass-top-standing-desk-small-bedrooms",
+    "status": "Queued"
+  },
+  {
+    "id": "KW-34",
+    "keyword": "quiet motor small sit stand desk under 50 decibels for shared rooms",
+    "pillar": "Small-Space Ergonomics",
+    "intent": "Informational",
+    "monetization_hook": "Affiliate recommendations for low-noise electric standing desks suitable for roommates or partners.",
+    "slug": "quiet-motor-small-sit-stand-desk-shared-rooms",
+    "status": "Queued"
+  },
+  {
+    "id": "KW-35",
+    "keyword": "standing desk control box and wire cover kit for clean cable management",
+    "pillar": "Cable Management",
+    "intent": "Transactional",
+    "monetization_hook": "Affiliate links to under-desk wire raceways, magnetic cable runners, and control box concealer shields.",
+    "slug": "standing-desk-control-box-wire-cover-kit",
+    "status": "Queued"
   }
 ]
