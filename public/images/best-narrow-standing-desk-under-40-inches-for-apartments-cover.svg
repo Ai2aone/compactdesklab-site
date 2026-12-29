@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" width="1200" height="630">
+  <defs>
+    <linearGradient id="bg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0f172a"/>
+      <stop offset="55%" stop-color="#064e3b"/>
+      <stop offset="100%" stop-color="#0f766e"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="44" patternUnits="userSpaceOnUse">
+      <path d="M 44 0 L 0 0 0 44" fill="none" stroke="rgba(255,255,255,0.06)" stroke-width="1"/>
+    </pattern>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bg)"/>
+  <rect width="1200" height="630" fill="url(#grid)"/>
+  <rect x="68" y="60" width="248" height="42" rx="21" fill="rgba(255,255,255,0.12)" stroke="rgba(255,255,255,0.25)"/>
+  <circle cx="92" cy="81" r="7" fill="#34d399"/>
+  <text x="110" y="87" font-family="Inter, system-ui, sans-serif" font-size="18" font-weight="700" fill="#ffffff">CompactDeskLab</text>
+  <rect x="68" y="136" width="440" height="36" rx="9" fill="rgba(255,255,255,0.12)"/>
+  <text x="84" y="160" font-family="Inter, sans-serif" font-size="15" font-weight="600" fill="#34d399">Pillar 1: Small-Space Desks &amp; Chairs</text>
+  <text x="68" y="256" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="48" font-weight="800" fill="#ffffff">Best Narrow Standing Desk</text>
+  <text x="68" y="320" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="48" font-weight="800" fill="#e2e8f0">Under 40 Inches for Apartments</text>
+  <text x="68" y="384" font-family="Plus Jakarta Sans, Inter, sans-serif" font-size="48" font-weight="800" fill="#cbd5e1">(2026)</text>
+  <text x="68" y="544" font-family="Inter, sans-serif" font-size="18" font-weight="600" fill="#e2e8f0">✓ 2026 Verified Specs  •  Comparison Tables  •  Visual Blueprint</text>
+</svg>
